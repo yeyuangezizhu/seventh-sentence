@@ -1,0 +1,19 @@
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+_build/fig/*.png
+_build/*.tmp
+
+# 预览与构建缓存
+**/.preview/
+**/build/
+**/.cxx/

@@ -1,0 +1,13 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "fog-harbor-seventh-night",
+  "version": "1.0.0",
+  "description": "雾港第七夜 —— 交互式剧情探索与多分支决策系统（HarmonyOS ArkTS 课程作品）",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.19"
+  }
+}
